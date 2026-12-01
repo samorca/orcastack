@@ -1,1 +1,0 @@
-deb [signed-by=/usr/share/keyrings/orcastack-archive-keyring.gpg] https://orcadevstack.github.io/orcastack/apt stable main
